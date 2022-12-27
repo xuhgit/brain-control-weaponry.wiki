@@ -1,6 +1,7 @@
 Welcome to the brain-control-weaponry wiki!
 
 ```
+ https://peacepink.ning.com/
  https://www.youtube.com/c/stop007
  https://stop007.org/
 
