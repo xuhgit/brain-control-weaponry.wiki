@@ -4,6 +4,10 @@ Welcome to the brain-control-weaponry wiki!
 https://en.wikipedia.org/wiki/Microwave_auditory_effect
 https://www.materialstoday.com/nanomaterials/comment/piezoelectric-nanotransducers/
 
+https://patents.google.com/patent/US5159703A/en?q=silent&q=subliminal&oq=silent+subliminal
+https://patents.google.com/patent/US6587729B2/en
+https://patents.google.com/patent/US6470214B1/en
+
 
  https://peacepink.ning.com/
  https://www.youtube.com/c/stop007
