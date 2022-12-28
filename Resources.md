@@ -1,6 +1,10 @@
 Welcome to the brain-control-weaponry wiki!
 
 ```
+https://en.wikipedia.org/wiki/Microwave_auditory_effect
+https://www.materialstoday.com/nanomaterials/comment/piezoelectric-nanotransducers/
+
+
  https://peacepink.ning.com/
  https://www.youtube.com/c/stop007
  https://stop007.org/
