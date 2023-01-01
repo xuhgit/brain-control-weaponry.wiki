@@ -2,7 +2,7 @@ Welcome to the brain-control-weaponry wiki!
 
 ```
 https://www.braingate.org/  
-
+https://sites.google.com/site/targetedindividualscanada/home
 
 
 
