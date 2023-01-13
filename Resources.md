@@ -1,6 +1,11 @@
 Welcome to the brain-control-weaponry wiki!
 
 ```
+patents related to these
+https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/NGOs/VIACTECAnnex.pdf
+
+
+
 https://www.braingate.org/  
 https://sites.google.com/site/targetedindividualscanada/home
 
