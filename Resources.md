@@ -1,6 +1,10 @@
 Welcome to the brain-control-weaponry wiki!
 
 ```
+Introduction video: 
+https://www.youtube.com/watch?v=T501LHx0R_Q
+https://www.youtube.com/watch?v=Fy3Ei9CTO3M
+
 patents related to these
 https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/NGOs/VIACTECAnnex.pdf
 
