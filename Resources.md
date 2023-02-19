@@ -2,6 +2,9 @@ Welcome to the brain-control-weaponry wiki!
 
 ```
 Introduction video: 
+Dr Robert Duncan The Ethics of Neuroweapons and Neuro technologies
+https://www.youtube.com/watch?v=42F9rgUYGNA&list=PLHSL33o2NTsDagQRrSfsdDOhzG-qNXnTY&index=32
+
 https://www.youtube.com/watch?v=Fy3Ei9CTO3M
 https://www.youtube.com/watch?v=T501LHx0R_Q
 https://www.youtube.com/watch?v=Fy3Ei9CTO3M  magnetic nano protein
